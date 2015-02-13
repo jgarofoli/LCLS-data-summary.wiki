@@ -1,3 +1,3 @@
 Welcome to the LCLS-data-summary wiki!
 
-- [RoadMap](../RoadMap)
+- [RoadMap](http://github.com/jgarofoli/LCLS-data-summary/wiki/RoadMap)
